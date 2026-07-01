@@ -1,0 +1,19 @@
+# AugPreviewApp .gitignore
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 打包输出
+dist/
+build/
+*.spec
+
+# 测试/日志
+output/
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db

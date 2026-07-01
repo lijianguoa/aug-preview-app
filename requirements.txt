@@ -1,0 +1,18 @@
+# -*- coding: utf-8 -*-
+# Micro-stain AugPreview - 依赖清单
+# 核心
+PyQt5>=5.15
+numpy>=1.20.0
+Pillow>=9.0.0
+opencv-python>=4.5.0
+matplotlib>=3.3.0      # 用于对比图合成
+
+# 增强（核心依赖）
+albumentations>=1.0.0
+
+# 染色专用变换
+scikit-image>=0.19.0    # HED 染色抖动、色泽归一化
+
+# 打包 (pip install pyinstaller)
+# 可选，仅打包时需要
+# pyinstaller>=5.0
